@@ -53,7 +53,7 @@ its evidence and a manifest.
 ### 1. Clone
 
 ```bash
-git clone <your-repository-url>
+git clone <https://github.com/WhiteKing-47/CyberTrace.git>
 cd CyberTrace
 ```
 
