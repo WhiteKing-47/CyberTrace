@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cybertrace"
+version = "1.0.0"
+description = "Local-first passive cyber investigation and OSINT case manager"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [{name = "CyberTrace contributors"}]
+dependencies = [
+  "dnspython>=2.6,<3",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8,<10",
+]
+
+[project.scripts]
+cybertrace = "main:menu"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
